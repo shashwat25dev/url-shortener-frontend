@@ -14,7 +14,7 @@ export default function Stats() {
 
   return (
     <div className="flex justify-center mt-16">
-      <div className="bg-white p-8 rounded-xl shadow-md w-[100]">
+     <div className="bg-white p-8 rounded-xl shadow-md w-full max-w-md">
         <h2 className="text-xl font-bold mb-4">URL Stats</h2>
 
         <input
